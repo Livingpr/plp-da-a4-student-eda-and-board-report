@@ -1,0 +1,8 @@
+# Generated data: regenerate with generate_data.py
+/student_performance.csv
+/duka_sales.csv
+/duka_dashboard_data.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
