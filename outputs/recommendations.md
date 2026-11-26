@@ -1,0 +1,2 @@
+1. **Target learners with attendance below 70% first.** They average 66.9 marks and 23.9% of them are At Risk, against 2.6% for the highest-attendance group, so attendance support (follow-up, transport or meal support) offers the most room to improve results.
+2. **Pilot the programme in Nairobi first**, where 9.2% of learners are At Risk, and include study-time support (about 2.1 marks per extra hour is the observed association). Because these are associations, run the pilot with a comparison group before scaling it up.
