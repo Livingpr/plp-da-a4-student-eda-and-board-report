@@ -1,5 +1,5 @@
 1. **8.2% of learners are At Risk.** 99 of 1,200 learners average below 60; 56.0% are Meeting (60 to 74) and 35.8% are Exceeding (75 and above).
-2. **Attendance is strongly associated with results.** attendance_rate has a weak positive correlation with average_score (r = 0.36). Learners attending below 70% average 66.9 against 75.4 for those above 85%, and 23.9% of the low-attendance group is At Risk against 2.6%.
-3. **More study hours go with higher scores, with limits.** Each extra weekly hour is associated with 2.1 more marks (R2 = 0.50), so study hours explain only 50% of the variation.
+2. **Attendance is clearly associated with results.** attendance_rate has a weak positive correlation with average_score (r = 0.36). Learners attending below 70% average 66.9 against 75.4 for those above 85%, and 23.9% of the low-attendance group is At Risk against 2.6%.
+3. **More study hours go with higher scores, with limits.** Each extra weekly hour is associated with 2.1 more marks (R2 = 0.50), so study hours explain about 50% of the variation in scores, and the rest comes from other factors.
 4. **Private-school learners score higher, and attendance and study time do not explain it.** They average 76.0 against 70.5, and the gap stays between 3.5 and 7.8 marks across every attendance band and study-hour quartile.
 5. **Nairobi has the highest share of At Risk learners (9.2%), Nakuru the lowest (6.4%).** Gender differences are small (girls 72.1, boys 71.9).
