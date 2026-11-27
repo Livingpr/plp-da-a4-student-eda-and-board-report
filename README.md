@@ -7,6 +7,10 @@
 1. **County education office.** `student_eda.ipynb` explores 1,200 students through five EDA steps (Structure, Univariate, Bivariate, Multivariate, Hypotheses), builds `average_score` and `performance_band`, tests whether the school-type gap survives controls for attendance and study hours, fits a trend line, and ends with findings, recommendations and limitations.
 2. **Duka Electronics board.** `board_report.ipynb` starts from a storyboard (audience, decision, Big Idea, SCR), builds the charts, shows a before-and-after makeover, and produces the one-page report in `reports/`. `dashboard.md` links to a live Looker Studio dashboard.
 
+## Full EDA report
+
+The Multivariate pivot tables, the `np.polyfit` trend line (slope, R², limitation), Findings, Recommendations and Limitations are in `student_eda.ipynb`, and also as plain text in [EDA_REPORT.md](EDA_REPORT.md).
+
 ## How to run
 
     pip install -r requirements.txt
